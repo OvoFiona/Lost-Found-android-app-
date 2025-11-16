@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:name=".ui.LostFoundApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LostFound"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.LostFound">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.RegisterActivity" />
+        <activity android:name=".ui.StudentDashboardActivity" />
+        <activity android:name=".ui.ReportLostItemActivity" />
+        <activity android:name=".ui.SecurityDashboardActivity" />
+        <activity android:name=".ui.RecordFoundItemActivity" />
+        <activity android:name=".ui.VerifyClaimsActivity" />
+        <activity android:name=".ui.AllItemsActivity" />
+        <activity android:name=".ui.MainActivity" />
+        <activity android:name=".ui.ItemDetailActivity" />
+        <activity android:name=".ui.SearchItemsActivity" />
+        <activity android:name=".ui.ProfileActivity" />
+        <activity android:name=".ui.SettingsActivity" />
+
+    </application>
+
+</manifest>

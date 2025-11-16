@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Lost$Found</string>
+
+    <!-- Common -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="search">Search</string>
+
+    <!-- User Types -->
+    <string name="student">Student</string>
+    <string name="security_guard">Security Guard</string>
+
+    <!-- Categories -->
+    <string-array name="categories">
+        <item>Electronics</item>
+        <item>Documents</item>
+        <item>Clothing</item>
+        <item>Accessories</item>
+        <item>Books</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Locations -->
+    <string-array name="locations">
+        <item>Library</item>
+        <item>Cafeteria</item>
+        <item>Classroom</item>
+        <item>Sports Complex</item>
+        <item>Parking</item>
+        <item>Administration</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Status -->
+    <string name="pending">Pending</string>
+    <string name="found">Found</string>
+    <string name="verified">Verified</string>
+    <string name="returned">Returned</string>
+<!-- In res/values/strings.xml -->
+    <string name="primary_color">Primary Color</string>
+
+<!-- In res/values/colors.xml -->
+    <color name="primary_color">#FFFFFF</color>
+
+<!-- In res/values/strings.xml -->
+    <!-- <string name="primary_color">Primary Color</string> -->
+
+<!-- In res/values/strings.xml -->
+    <!-- <string name="primary_color">Primary Color</string> -->
+</resources>
